@@ -1,0 +1,113 @@
+@font-face {
+  font-family: "Livret";
+  src: url("./fonts/TT Livret Text Trial Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background-color: #f0f0f0;
+}
+
+.myservices__container {
+  /* border: 1mm solid red; */
+
+  max-width: 1160px;
+  width: calc(100% - 40px);
+  margin: 90px auto;
+
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 45px 0;
+
+}
+
+.myservices__title{
+    font-family: "Livret, Inter";
+    font-size: 28px;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    color: #2e2e2e;
+
+}
+
+.myservices__card-box{
+
+    /* border: .5mm solid green; */
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+      row-gap: 0;
+
+    margin-top: 30px;
+}
+
+
+.myservices__card-link{
+    /* border: .5mm solid blue; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    text-decoration: none;
+    background-color: #fff;
+ 
+    border-bottom: .2mm solid #bad3ff;
+    /* width: 50%; */
+}
+
+.myservices__card-link_hovered{
+background-color: #e4ebff;
+}
+
+/* .myservices__card-link:last-child{
+    border: none;
+} */
+
+.myservices__card-name{
+    font-family: "Livret, Inter";
+    font-size: 22px;
+    font-weight: 400;
+    font-style: normal;
+    color: #2e2e2e;
+    width: 90%;
+
+}
+
+.myservices__card-button{
+    height: 27px;
+    width: 15px;
+}
+
+@media screen and (max-width: 960px){
+/* .myservices__card-box{
+
+ 
+    grid-template-columns: repeat(1, 1fr);
+
+} */
+}
+
+
+@media screen and (max-width: 640px){
+.myservices__card-box{
+
+ 
+    grid-template-columns: repeat(1, 1fr);
+
+}
+
+.myservices__card-name{
+
+    font-size: 20px;
+
+
+}
+
+.myservices__title{
+    font-size: 24px;
+}
+}
